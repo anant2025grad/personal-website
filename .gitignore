@@ -1,0 +1,17 @@
+# Local hosting metadata from the original prototype
+.openai/
+
+# Résumé is linked from the live site and excluded from GitHub
+dist/anant-palve-resume.pdf
+
+# Local tools and generated output
+node_modules/
+outputs/
+output/
+tmp/
+__pycache__/
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db
